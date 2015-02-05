@@ -1,3 +1,3 @@
 Welcome to the variant-store wiki!
 
-[User Stories](stories)
+[User Stories](Upload-Stories)
