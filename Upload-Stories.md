@@ -4,4 +4,8 @@
 
 1. As a user, I want to remove a VCF file from a specific patient.
 
+1. As a user, I would like to download a patient's VCF file.
+
+2. As a user, I would like to generate reports with the results of my queries.
+
 1. As a lab technician, I would like to upload multiple freshly-generated VCFs belonging to many patients.
