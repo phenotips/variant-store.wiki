@@ -1,4 +1,4 @@
-1. As a user, I want to add VCF files to a specific patient.
+1. As a user, I want to add a VCF file to a specific patient.
 
 1. As a user, I want to know when a VCF file has been added to a patient, and is ready to be interacted with.
 
