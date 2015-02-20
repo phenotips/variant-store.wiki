@@ -13,9 +13,10 @@ Request
 Response
 ```js
 [{
-"patientID":"p0001"
+"patientID":"p0001",
 "Relevant-Variants":[{variant1},{variant2}]
 },
-{patient2},
-etc]
+//{patient2},
+//etc
+]
 ```
